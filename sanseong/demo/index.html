@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>좀비 산성: 조선 디펜스 데모 소개</title>
+<style>
+  :root { --ink:#1a1426; --panel:#241d33; --line:#4a3d57; --paper:#f4ecd8; --dim:#b9b3c4; --gold:#e8b84a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--ink); color:var(--paper); font:16px/1.7 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif; word-break:keep-all; }
+  main { max-width:960px; margin:0 auto; padding:0 20px 72px; }
+  .cover { display:block; width:100%; height:auto; }
+  h1 { font-size:2rem; line-height:1.3; margin:32px 0 8px; }
+  h2 { font-size:1.35rem; color:var(--gold); margin:56px 0 12px; padding-top:16px; border-top:1px solid var(--line); }
+  p { margin:8px 0; max-width:44em; }
+  .lead { font-size:1.1rem; }
+  table { width:100%; border-collapse:collapse; margin:12px 0; }
+  th, td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--line); }
+  th { width:9.5em; color:var(--dim); font-weight:500; }
+  .shots { display:grid; grid-template-columns:repeat(5,1fr); gap:10px; margin:20px 0; }
+  .shots img { width:100%; height:auto; display:block; }
+  ul { padding-left:1.2em; } li { margin:4px 0; }
+  a { color:var(--gold); }
+  .games td:last-child { white-space:nowrap; }
+  .note { color:var(--dim); font-size:.9rem; }
+  @media (max-width:640px) { h1 { font-size:1.6rem; } .shots { grid-template-columns:repeat(2,1fr); } th { width:6.5em; } }
+</style>
+</head>
+<body>
+<main>
+<img class="cover" src="cover.jpg" alt="보름달 아래 산성으로 몰려오는 좀비 떼" width="1024" height="578">
+<h1>좀비 산성: 조선 디펜스 데모</h1>
+<p class="lead">목책으로 산길을 비틀고, 장수의 필살기로 좀비 떼를 쓸어버리는 조선 배경의 로그라이크 타워 디펜스입니다. 데모에는 첫 지역 「돌포 포구」가 들어 있습니다.</p>
+
+<table>
+  <tr><th>장르</th><td>로그라이크 타워 디펜스 (세로 화면, 한 손 조작)</td></tr>
+  <tr><th>데모 범위</th><td>첫 지역의 스테이지 3개: 갯마을, 염전, 옛 진터</td></tr>
+  <tr><th>데모 가격</th><td>무료. 인앱 상품과 광고 없음</td></tr>
+  <tr><th>플랫폼</th><td>Android. 로그인과 서버가 없고 인터넷 없이 플레이</td></tr>
+  <tr><th>AID · 패키지</th><td>OA01014593 · com.fiveduckgames.sanseong.demo</td></tr>
+  <tr><th>본편</th><td>유료 3,300원. 2027년 2월 초 Android 출시 예정. 데모와 다른 앱이며 저장 데이터는 이어지지 않음</td></tr>
+</table>
+
+<div class="shots">
+  <img src="1.jpg" alt="의병장이 필살기를 쓰는 밤 전투" width="720" height="1280">
+  <img src="2.jpg" alt="목책으로 길을 꺾는 낮 화면" width="720" height="1280">
+  <img src="3.jpg" alt="궁수대를 강화하는 화면" width="720" height="1280">
+  <img src="4.jpg" alt="밤을 넘긴 뒤 카드 세 장 중 하나를 고르는 화면" width="720" height="1280">
+  <img src="5.jpg" alt="돌포 포구의 만화 컷씬" width="720" height="1280">
+</div>
+
+<h2>어떻게 노는 게임인가</h2>
+<ul>
+  <li><b>낮: 길을 만든다.</b> 좀비는 늘 가장 짧은 길로 옵니다. 목책으로 길을 길게 꺾고 궁수대, 총통 같은 시설을 길목에 세웁니다.</li>
+  <li><b>밤: 떼를 막는다.</b> 장수를 끌어서 옮기고 기술을 쓰다가, 떼가 뭉친 순간 필살기를 터뜨립니다.</li>
+  <li><b>새벽: 카드를 고른다.</b> 밤을 넘길 때마다 카드를 골라 판마다 다른 방어선을 만듭니다.</li>
+</ul>
+<p>무기와 장수, 우두머리는 조선과 우리 옛이야기에서 가져왔고, 이야기는 만화 컷씬으로 이어집니다.</p>
+
+<h2>베타에서 확인하려는 것</h2>
+<table>
+  <tr><th>첫 안내</th><td>길 꺾기와 장수 조작을 설명 없이도 이해하는가</td></tr>
+  <tr><th>난이도</th><td>첫 스테이지와 첫 지역이 처음 하는 사람에게 알맞은가</td></tr>
+  <tr><th>기기</th><td>여러 Android 기기에서 멈춤이나 느려짐이 없는가</td></tr>
+</table>
+<p>난이도는 자동 플레이 시뮬레이션으로 먼저 맞췄습니다. 능숙하게 하는 봇은 첫 스테이지를 96%, 첫 지역 전체를 72% 확률로 깹니다. 실제 이용자의 결과와 비교해 첫 지역의 난이도와 안내를 고치고 본편에 반영하겠습니다.</p>
+
+<h2>테스트 방법</h2>
+<table>
+  <tr><th>목표 구간</th><td>첫 스테이지 「갯마을」(8밤) 완료</td></tr>
+  <tr><th>설문</th><td>목표를 달성한 사람에게만 게임 안에서 설문 단추를 보여 줍니다. 약 3분</td></tr>
+  <tr><th>보상 대상</th><td>설문을 마치고 개인정보 제공에 동의한 사람 가운데 100명 추첨</td></tr>
+  <tr><th>희망 일정</th><td>2027년 1월 12일 ~ 25일</td></tr>
+</table>
+
+<h2>본편</h2>
+<p>6개 지역과 18개 스테이지, 장수 6명, 우두머리 12종, 카드 96장, 무한 수성과 오늘의 도전이 들어 있습니다. 한국어, 영어, 일본어, 중국어 간체와 번체를 지원합니다. 광고와 인앱 상품은 없습니다.</p>
+
+<h2 id="studio">회사 소개: 파이브 덕 게임즈</h2>
+<table>
+  <tr><th>직원 수</th><td>1명. 외부 조력자가 1명씩 재미 테스트와 기능 테스트를 돕습니다</td></tr>
+  <tr><th>하는 일</th><td>모바일 게임 개발과 직접 서비스</td></tr>
+  <tr><th>연락처</th><td><a href="mailto:fiveduckgames@gmail.com">fiveduckgames@gmail.com</a></td></tr>
+</table>
+<p>Google Play에 게임 13종을 출시했습니다. 주요 출시작은 다음과 같습니다.</p>
+<table class="games">
+  <tr><td>동방 체스 (TOUHOU CHESS)</td><td>다운로드 1천+</td></tr>
+  <tr><td>매드레이서: 자동차 생존 로그라이크</td><td>다운로드 1천+</td></tr>
+  <tr><td>와장창 괴수: 도시 부수기 방치형 키우기</td><td>다운로드 1천+</td></tr>
+  <tr><td>메테오 펀치</td><td>다운로드 1천+</td></tr>
+  <tr><td>피기팝: 저금통 부수기</td><td>다운로드 1천+</td></tr>
+  <tr><td>Bumpy Road</td><td>다운로드 1천+</td></tr>
+</table>
+<p class="note">2026년 12월 8일 Google Play 표시 기준. <a href="https://play.google.com/store/apps/developer?id=FIVE+DUCK+GAMES">전체 게임 보기</a></p>
+</main>
+</body>
+</html>
