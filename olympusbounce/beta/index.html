@@ -20,6 +20,7 @@
   th { width:9.5em; color:var(--dim); font-weight:500; }
   .shots { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin:20px 0; }
   .shots img { width:100%; height:auto; display:block; }
+  .play { display:block; width:100%; max-width:360px; height:auto; margin:16px 0; background:#000; }
   ul { padding-left:1.2em; } li { margin:4px 0; }
   a { color:var(--gold); }
   .games td:last-child { white-space:nowrap; }
@@ -52,6 +53,12 @@
   <img src="7.jpg" alt="처음 시작할 때 SSR 신 한 명을 고르는 선물 화면" width="1300" height="731">
   <img src="8.jpg" alt="운명 거스르기와 신전 지도 화면" width="1300" height="731">
 </div>
+
+<h2 id="video">플레이 영상</h2>
+<video class="play" controls preload="metadata" playsinline poster="play.jpg" width="720" height="1280">
+  <source src="play.mp4" type="video/mp4">
+</video>
+<p class="note">베타 빌드의 첫 단계 1-1 「첫 계단」을 처음부터 끝까지 녹화했습니다 (1분 52초, Android 에뮬레이터, 소리 없음). <a href="play.mp4">영상 파일 바로 열기</a></p>
 
 <h2>어떻게 노는 게임인가</h2>
 <ul>
